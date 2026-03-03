@@ -17,6 +17,10 @@ export const EditScreenInfo: React.FC<EditScreenInfoProps> = ({ path }) => {
           <Text>{path}</Text>
         </View>
         <Text className={styles.getStartedText}>{description}</Text>
+
+        <Text className='text-red-400'>
+          Read the docs to discover what to do next:
+        </Text>
       </View>
     </View>
   );
